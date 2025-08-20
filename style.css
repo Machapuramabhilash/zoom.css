@@ -1,0 +1,141 @@
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 250px;
+
+}
+.main2{
+    border: 2px solid;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color:black;
+    border-radius: 8px;
+}
+.sub1{
+    padding-top: 5px;
+    padding-left: 15px;
+    color: white;
+}
+.sub2{
+    padding-top: 5px;
+    padding-left: 20px;
+    color: white;
+}
+.sub3{
+    padding-top: 5px;
+    padding-left: 20px;
+    color: white;
+}
+.sub4{
+    padding-top: 5px;
+    padding-left: 20px;
+    color: white;
+}
+.sub5{
+    padding-top: 5px;
+    padding-left: 20px;
+    color: white;
+}
+.sub6{
+    padding-top: 5px;
+    padding-left: 20px;
+    color: white;
+}
+.sub7{
+    padding-top: 5px;
+    padding-left: 20px;
+    color: white;
+}
+.sub8{
+    padding-top: 5px;
+    padding-left: 20px;
+    color: white;
+}
+.sub9{
+    padding-top: 5px;
+    padding-left: 20px;
+    color: white;
+}
+.H{
+    margin-left: 10px;
+    padding: 10px;
+}
+.cnt1{
+    margin-left: 7px;
+}
+.cnt2{
+    margin-left: 7px;
+}
+.cnt3{
+    margin-left: 7px;
+}
+.cnt4{
+    margin-left: 12px;
+}
+.cnt5{
+    margin-left: 12px;
+}
+.cnt6{
+    margin-left: 10px;
+}
+.cnt7{
+    margin-left: 7px;
+}
+.cnt8{
+    margin-left: 7px;
+}
+.cnt9{
+    margin-left: 10px;
+}
+.bi-people{
+    margin-left: 25px;
+}
+.bi-arrow-up-square-fill{
+    color: rgb(90, 255, 40);
+    font-size: 20px;
+}
+.bi-highlighter{
+    margin-left: 20px;
+}
+.bi-person-video{
+    margin-left: 30px;
+}
+.record{
+    margin-left: 450px;
+    border: 2px solid;
+    display: flex;
+    width: 30%;
+    justify-content: space-around;
+    align-items: center;
+}
+.record2{
+    width: 250px;
+    margin-left: 390px;
+background-color: lightgreen;
+position: absolute;
+border-radius: 0px 0px 0px 5px;
+}
+.record3{
+    display: flex;
+    width: 130px;
+    margin-left: 50%;
+    margin-top: opx;
+    padding-left: 20px;
+background-color:red;
+position: absolute;
+border-radius: 0px 0px 5px 0px;
+}
+.bi-arrow-90deg-up{
+    padding-right: 20px;
+}
+.bi-square-fill{
+padding-right: 10px;
+color: white;
+font-size: 8px;
+padding-top: 3px;
+}
+.bi-shield-check{
+    padding-left: 20px;
+}
